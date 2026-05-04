@@ -4,6 +4,15 @@ import Image from "next/image";
 import styles from "./page.module.css";
 import { useFetchData } from "./useFetchData";
 
+type Card = {
+  id: number;
+  blueprint_id: number;
+  cardname_en: string;
+  properties_hash: {
+    collector_number: string;
+  };
+};
+
 export default function Home() {
   const { data, error, loading } = useFetchData();
 
@@ -29,7 +38,7 @@ export default function Home() {
         </div>
       )}
       {data &&
-        data.map((card) => (
+        data.map((card: Card) => (
           <div
             key={card.id}
             className={styles.card}
