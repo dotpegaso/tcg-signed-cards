@@ -28,7 +28,6 @@ export default function Home() {
           <span className={styles.loader}></span>
         </div>
       )}
-      {error && <p>Error: {error.message}</p>}
       {data &&
         data.map((card) => (
           <div
