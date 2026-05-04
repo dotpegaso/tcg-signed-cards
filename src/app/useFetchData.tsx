@@ -73,8 +73,7 @@ const MOCK_EXPANSIONS = [
 
 const BASE_URL = "https://api.cardtrader.com/api/v2";
 const EXPANSION_URL = `${BASE_URL}/marketplace/products?expansion_id=`;
-const BEARER_TOKEN =
-  "eyJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJjYXJkdHJhZGVyLXByb2R1Y3Rpb24iLCJzdWIiOiJhcHA6NzczNyIsImF1ZCI6ImFwcDo3NzM3IiwiZXhwIjo0OTEyNTUzNTMwLCJqdGkiOiJiMTYzMTMxYS1lYmZlLTQ0ZmItODAyYS1iMWM5OGFmYTE1NGIiLCJpYXQiOjE3NTY4Nzk5MzAsIm5hbWUiOiJEb3RwZWdhc28gQXBwIDIwMjMxMDAxMDUxNTMyIn0.RjltnhWNzL2MM_OxeCwH_2X1w0JE23Zz9YMEVWPsl8fB7EO3zVfqRBIwpQXFPwWOwCI36nV7j5mE7yrVDizS5bEdfkKpeDfATcBy7ldf_BdY8IS8EVyeQxRFgu79JPEhxvU7DSM7ZKUk46x5oQk3ZfWoqdGljcqo6m8SUQZlYOGcwrcyizM9W2XTS-ATDVEsr0BvfVlzpaC03KW8vU2FJwX72Bmd3I4LR4PaUJfxNZmWTewcccU3mKlyQJnjM5NzFFMwlSIH0fDLJ7zwPVNhHodf9mEtgF8NAiAjo1mGD4OJr12EHv0vLO6Hbjctiwh6H3vzzh54aVxN_1-SDDToyg";
+const BEARER_TOKEN = process.env.NEXT_PUBLIC_BEARER_KEY;
 
 export const useFetchData = () => {
   const [data, setData] = useState<unknown[]>([]);
