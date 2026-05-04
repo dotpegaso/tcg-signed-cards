@@ -1,7 +1,12 @@
+"use client";
+
 import Image from "next/image";
 import styles from "./page.module.css";
+import { useFetchData } from "./useFetchData";
 
 export default function Home() {
+  const { data, error } = useFetchData();
+  console.log({ data });
   return (
     <div className={styles.page}>
       <main className={styles.main}>
