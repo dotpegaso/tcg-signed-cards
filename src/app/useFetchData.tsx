@@ -69,6 +69,11 @@ const MOCK_EXPANSIONS = [
     name: "High Seas - Treasure Pack",
   },
   { id: 4251, code: "sup", name: "Super Slam" },
+  {
+    id: 4375,
+    code: "pen",
+    name: "Compendium of Rathe",
+  },
 ];
 
 const BASE_URL = "https://api.cardtrader.com/api/v2";
