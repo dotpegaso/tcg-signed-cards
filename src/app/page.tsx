@@ -38,17 +38,17 @@ export default function Home() {
         </div>
       )}
       {data &&
-        data.map((card: Card) => (
+        data.map((card: any) => (
           <div
             key={card.id}
             className={styles.card}
             onClick={() => handleClick(card.blueprint_id)}
           >
             <Image
-              alt={`Flesh and Blood ${card.cardname_en} card`}
               width={161}
               height={225}
               quality={50}
+              alt={`Flesh and Blood ${card.cardname_en} card`}
               loading="eager"
               src={getImageUrl(card.properties_hash.collector_number)}
             />

@@ -97,8 +97,8 @@ export const useFetchData = () => {
             );
           }
           const data = await response.json();
-          const filteredData = Object.values(data).flatMap((array) =>
-            array.filter((item) => item.properties_hash.signed === true),
+          const filteredData = Object.values(data).flatMap((array: any) =>
+            array.filter((item: any) => item.properties_hash.signed === true),
           );
 
           allData.push(filteredData);
@@ -108,7 +108,7 @@ export const useFetchData = () => {
         }
 
         setData(allData.flat()); // Use flat to flatten nested arrays
-      } catch (error) {
+      } catch (error: any) {
         setError(error.message);
       } finally {
         setLoading(false);
